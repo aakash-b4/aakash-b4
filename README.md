@@ -1,5 +1,20 @@
-# 💫 About Me:
-🔭 I’m currently working on<br><br>AWS infrastructure and CI/CD automation<br><br>Improving reliability and deployment workflows<br><br>👯 I’m looking to collaborate on<br><br>Infrastructure as Code projects<br><br>DevOps automation and tooling<br><br>🤝 I’m looking for help with<br><br>Production Kubernetes best practices<br><br>Observability and incident response<br><br>🌱 I’m currently learning<br><br>Kubernetes and cloud security fundamentals<br><br>Scalable and reliable system design<br><br>💬 Ask me about<br><br>AWS, CI/CD pipelines, and automation<br><br>Docker and DevOps workflows<br><br>⚡ Fun fact<br><br>I enjoy automating repetitive tasks and simplifying systems<br>
+# 💫 About Me
+
+🔭 **Working on**  
+AWS infrastructure and CI/CD automation  
+
+🌱 **Learning**  
+Kubernetes, cloud security, system reliability  
+
+🤝 **Open to collaborating on**  
+Infrastructure as Code and DevOps tooling  
+
+💬 **Ask me about**  
+AWS, CI/CD pipelines, Docker  
+
+⚡ **Fun fact**  
+I enjoy automating repetitive tasks and simplifying systems
+
 
 
 ## 🌐 Socials:
